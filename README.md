@@ -1,0 +1,58 @@
+# 一人公司 · 全能行业成长导师 (`solo-founder-mentor` v2.1)
+
+面向**一人公司创始人**与**终身学习者**的跨平台常驻全能导师插件（全面兼容 **Windows 10/11 + macOS + Linux**）。
+核心能力：
+1. **按话题切换行业前辈**：技术架构师、产品总监、商业操盘手、法务合规顾问、独立运营前辈——四步法带教并沉淀四象限成长档案。
+2. **HTML 可视化优先教学**：支持 Antigravity 内嵌组件，以及 macOS / Windows / 鸿蒙 / 手机断网直开的零依赖单文件 `.html`。
+3. **跨平台一包多用**：内置 Antigravity、Claude Code、Cursor、Codex、Gemini CLI 清单与零依赖自动安装器（Node 版 + Windows 原生 PowerShell 版）。
+
+---
+
+## 新电脑 / 同事拉取与一键加载
+
+> **私人仓库地址**：`https://github.com/sebord/solo-founder-mentor`（确保团队成员已被添加为仓库 Collaborator 并已登录 Git）。
+
+### 方式一：Windows 电脑（PowerShell，无需提前装 Node.js）
+```powershell
+git clone https://github.com/sebord/solo-founder-mentor.git
+Set-Location solo-founder-mentor
+powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -Target auto
+```
+- 如果在 **Cursor** 项目中使用，可追加 `-Project <你的项目路径>` 自动写入 `.cursor\rules\solo-founder-mentor.mdc`。
+- 如果本机已装 Node >= 16，也可以直接运行：`node scripts/install.mjs --target auto`。
+
+### 方式二：macOS / Linux 电脑
+```bash
+git clone https://github.com/sebord/solo-founder-mentor.git
+cd solo-founder-mentor
+node scripts/install.mjs --target auto
+```
+
+### 方式三：直接交给你的本地 AI Agent 自动安装
+把仓库拉到本地（或发给任何本地 Agent）后，直接对它说：
+> 请阅读这个仓库里的 `AGENT_BOOTSTRAP.md`，按我当前系统自动执行安装脚本加载 `solo-founder-mentor` 插件，并告诉我写入了哪些路径。
+
+### 后续同步更新
+```bash
+git pull && node scripts/install.mjs --target auto
+```
+（Windows 无 Node 环境用：`git pull; powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -Target auto`）
+
+---
+
+## 同事拉取后必改的一处：`[USER_PROFILE]`
+
+同事的行业或技术背景不同时，安装前（或安装后在已装目录里）打开 `rules/AGENTS.md`（以及按需改 `.cursor/rules/solo-founder-mentor.mdc`、`portable/SYSTEM_PROMPT_PORTABLE.md`），找到 **`[USER_PROFILE]`** 一节，把个人技术栈/行业经验换成自己的即可。
+
+---
+
+## 多 Agent 安装路径对照表
+
+| AI 产品 | macOS / Linux 安装位置 | Windows 安装位置 |
+|---|---|---|
+| **Antigravity** | `~/.gemini/config/plugins/solo-founder-mentor/` | `%USERPROFILE%\.gemini\config\plugins\solo-founder-mentor\` |
+| **Claude Code** | `~/.claude/CLAUDE.md` + `~/.claude/skills/domain-growth-mentor/` | `%USERPROFILE%\.claude\CLAUDE.md` + `%USERPROFILE%\.claude\skills\domain-growth-mentor\` |
+| **Cursor** | `<项目>/.cursor/rules/solo-founder-mentor.mdc` + `~/.cursor/skills/` | `<项目>\.cursor\rules\solo-founder-mentor.mdc` + `%USERPROFILE%\.cursor\skills\` |
+| **Codex / Agent CLI** | `~/.codex/AGENTS.md` + `~/.agents/skills/domain-growth-mentor/` | `%USERPROFILE%\.codex\AGENTS.md` + `%USERPROFILE%\.agents\skills\domain-growth-mentor\` |
+| **Gemini CLI** | `~/.gemini/GEMINI.md` + `~/.gemini/skills/domain-growth-mentor/` | `%USERPROFILE%\.gemini\GEMINI.md` + `%USERPROFILE%\.gemini\skills\domain-growth-mentor\` |
+| **网页端大模型**（无本地权限） | 直接复制 [`portable/SYSTEM_PROMPT_PORTABLE.md`](./portable/SYSTEM_PROMPT_PORTABLE.md) 粘贴到系统指令 | 同左 |
