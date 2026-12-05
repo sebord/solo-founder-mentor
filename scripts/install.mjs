@@ -217,7 +217,7 @@ function main() {
     JSON.stringify(
       {
         plugin: PLUGIN_NAME,
-        version: "2.1.0",
+        version: "2.2.0",
         platform: process.platform,
         dry_run: dryRun,
         targets,

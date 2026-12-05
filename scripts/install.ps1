@@ -216,7 +216,7 @@ foreach ($t in $Targets) {
 
 $Result = @{
   plugin = $PluginName
-  version = "2.1.0"
+  version = "2.2.0"
   platform = "windows-powershell"
   dry_run = [bool]$DryRun
   targets = @($Targets)
