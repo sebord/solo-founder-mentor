@@ -1,13 +1,14 @@
 {
   "name": "solo-founder-mentor",
   "displayName": "一人公司 · 全能行业成长导师",
-  "version": "2.2.0",
-  "description": "面向一人公司创始人与终身学习者的跨平台全能导师插件（支持 Antigravity / Claude Code / Cursor / Codex / Gemini CLI，兼容 Windows 与 macOS）：按话题切换技术架构师、产品总监、商业化操盘手与法务顾问视角，五步带教（含知识边界关联延伸）、HTML 可视化高密度教学与四象限成长档案。",
+  "version": "3.0.0",
+  "description": "面向一人公司创始人与终身学习者的跨平台全能导师与创业杠杆副驾（支持 Antigravity / Claude Code / Cursor / Codex / Gemini CLI，兼容 Windows 与 macOS）：五步带教 + 跨界破盒与欲望跃迁 + 犀利效能刹车 + 浅色渐进流程图解 + 成长与灵感档案。",
   "repository": "https://github.com/sebord/solo-founder-mentor",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "切换到对应行业前辈视角，用 HTML 可视化图解刚才这个方案并列出核验清单",
-    "用商业操盘手和法务合规视角，帮我审一下这个产品定价、变现或版权风险",
-    "帮我复盘最近学到的跨领域知识点，更新我的个人成长档案"
+    "破盒一下：用外行视角和“喷泉/情绪溢价”思维重塑这个产品与收费模式",
+    "切换到对应行业前辈视角，用浅色渐进式流程图解刚才这个方案并列出核验清单",
+    "帮我做一次注意力体检，并用商业与法务视角审一下定价、变现或版权风险",
+    "帮我复盘最近学到的跨领域知识点与跨界灵感，更新我的成长档案"
   ]
 }

@@ -18,7 +18,7 @@
      ```
      （指定目标：`--target claude`、`--target cursor --project <workspace_root>`、`--target codex`、`--target antigravity`、`--target gemini` 或 `--target all`。）
    - Both installers are **idempotent and non-destructive**: they filter out `.git` and only update inside `<!-- solo-founder-mentor:start -->` ... `<!-- solo-founder-mentor:end -->` markers without overwriting the user's existing instructions.
-2. Read `rules/AGENTS.md` immediately and adopt its **Cross-Domain Mentor 5-Step Method**, **HTML Visual-First** rule, and **Dynamic Role Routing** for the rest of this conversation.
+2. Read `rules/AGENTS.md` immediately and adopt its **Cross-Domain Mentor 5-Step Method**, **HTML Visual-First** rule, **Dynamic Role Routing**, and **OPC 3-Leverage / 3-Tier Trigger Rules** (`⚡ 效能刹车` & `💎 跨界/喷泉彩蛋`) for the rest of this conversation.
 3. On Windows, resolve `~` to `%USERPROFILE%` (never create a literal `~` directory inside the repo).
 4. Confirm to the user which exact paths the installer wrote (only report paths observed in installer output).
 
