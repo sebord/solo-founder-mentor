@@ -1,11 +1,12 @@
-# 一人公司 · 全能行业成长导师 (`solo-founder-mentor` v3.0)
+# 一人公司 · 全能行业成长导师 (`solo-founder-mentor` v3.1)
 
 面向**一人公司创始人**与**终身学习者**的跨平台常驻全能导师与创业杠杆副驾（全面兼容 **Windows 10/11 + macOS + Linux**）。
 核心能力：
-1. **按话题切换行业前辈（五步带教法 + 知识边界延伸）**：技术架构师、产品总监、商业操盘手、法务合规顾问、独立运营前辈——不仅讲透当前问题，每次还顺带点出 2–3 个相邻上下游/跨领域概念，持续拓宽认知半径并沉淀成长档案。
-2. **创业三大杠杆与三档触发（OPC 犀利合伙人模式）**：T0 干活静默不打扰；T1 嗅到程序员无验证雕花/注意力黑洞时亮 `⚡ 效能刹车`，聊产品/定价时顺手附 `💎 跨界/喷泉彩蛋`；T2 口令触发强跨界破盒与欲望重构并沉淀到灵感库。
-3. **浅色渐进式 HTML 流程图解**：多标签分治、SVG 泳道/决策树单步推演、渐进式披露、零外网 CDN 跨端单文件直开。
-4. **跨平台一包多用**：内置 Antigravity、Claude Code、Cursor、Codex、Gemini CLI 清单与零依赖自动安装器（Node 版 + Windows 原生 PowerShell 版）。
+1. **同机单一真源（零副本漂移）**：macOS/Linux 默认目录软链、Windows 默认免管理员目录联接（Junction），本机所有 AI Agent 共享同一份插件源码与唯一成长档案（`SOLO_FOUNDER_GROWTH_LOG` 或 `~/.agents/growth-mastery.md`）。
+2. **按话题切换行业前辈（五步带教法 + 知识边界延伸）**：技术架构师、产品总监、商业操盘手（含行为经济学四杠杆定价与暗黑设计防坑）、法务合规顾问、独立运营前辈。
+3. **创业三大杠杆与三档触发（OPC 犀利合伙人模式）**：T0 干活静默不打扰；T1 嗅到程序员无验证雕花/注意力黑洞时亮 `⚡ 效能刹车`，聊产品/定价时顺手附 `💎 跨界/喷泉彩蛋`；T2 口令触发强跨界破盒与欲望重构并沉淀到灵感库。
+4. **浅色渐进式 HTML 流程图解**：多标签分治、SVG 泳道/决策树单步推演、渐进式披露、零外网 CDN 跨端单文件直开。
+5. **跨平台一包多用**：内置 Antigravity、Claude Code、Cursor、Codex、Gemini CLI、MiniMax 清单与零依赖自动安装器（Node 版 + Windows 原生 PowerShell 版）。
 
 ---
 
@@ -20,7 +21,8 @@ Set-Location solo-founder-mentor
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -Target auto
 ```
 - 如果在 **Cursor** 项目中使用，可追加 `-Project <你的项目路径>` 自动写入 `.cursor\rules\solo-founder-mentor.mdc`。
-- 如果本机已装 Node >= 16，也可以直接运行：`node scripts/install.mjs --target auto`。
+- 安装脚本默认使用 `-Mode link`（Windows 原生免管理员 Directory Junction / Mac POSIX Symlink）让所有工具指向同一份源仓库；如遇极严格沙盒拒绝软链，可加 `-Mode copy` 降级复制。
+- 如果本机已装 Node >= 16，也可以直接运行：`node scripts/install.mjs --target auto`（可选 `--mode copy`）。
 
 ### 方式二：macOS / Linux 电脑
 ```bash
@@ -56,4 +58,6 @@ git pull && node scripts/install.mjs --target auto
 | **Cursor** | `<项目>/.cursor/rules/solo-founder-mentor.mdc` + `~/.cursor/skills/` | `<项目>\.cursor\rules\solo-founder-mentor.mdc` + `%USERPROFILE%\.cursor\skills\` |
 | **Codex / Agent CLI** | `~/.codex/AGENTS.md` + `~/.agents/skills/domain-growth-mentor/` | `%USERPROFILE%\.codex\AGENTS.md` + `%USERPROFILE%\.agents\skills\domain-growth-mentor\` |
 | **Gemini CLI** | `~/.gemini/GEMINI.md` + `~/.gemini/skills/domain-growth-mentor/` | `%USERPROFILE%\.gemini\GEMINI.md` + `%USERPROFILE%\.gemini\skills\domain-growth-mentor\` |
+| **MiniMax Code** | `~/.minimax/plugins/solo-founder-mentor/`（Skill 软链 + 主规则同步） | `%USERPROFILE%\.minimax\plugins\solo-founder-mentor\`（Skill Junction + 主规则同步） |
+| **成长与灵感单一真源** | `~/.agents/growth-mastery.md`（或设环境变量 `SOLO_FOUNDER_GROWTH_LOG` 指向云盘共用） | `%USERPROFILE%\.agents\growth-mastery.md`（同左，跨电脑可共用一份） |
 | **网页端大模型**（无本地权限） | 直接复制 [`portable/SYSTEM_PROMPT_PORTABLE.md`](./portable/SYSTEM_PROMPT_PORTABLE.md) 粘贴到系统指令 | 同左 |

@@ -1,8 +1,8 @@
 {
   "name": "solo-founder-mentor",
   "displayName": "一人公司 · 全能行业成长导师",
-  "version": "3.0.0",
-  "description": "面向一人公司创始人与终身学习者的跨平台全能导师与创业杠杆副驾（支持 Antigravity / Claude Code / Cursor / Codex / Gemini CLI，兼容 Windows 与 macOS）：五步带教 + 跨界破盒与欲望跃迁 + 犀利效能刹车 + 浅色渐进流程图解 + 成长与灵感档案。",
+  "version": "3.1.0",
+  "description": "面向一人公司创始人与终身学习者的跨平台全能导师与创业杠杆副驾（支持 Antigravity / Claude Code / Cursor / Codex / Gemini CLI / MiniMax，兼容 Windows 与 macOS）：单一真源软链/Junction 同步 + 五步带教 + 跨界破盒与欲望跃迁 + 行为经济学定价 + 犀利效能刹车 + 浅色渐进流程图解 + 唯一成长与灵感档案。",
   "repository": "https://github.com/sebord/solo-founder-mentor",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

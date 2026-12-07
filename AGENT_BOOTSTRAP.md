@@ -11,13 +11,13 @@
      ```powershell
      powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -Target auto
      ```
-     （如需安装 Cursor 项目规则，追加 `-Project <workspace_root>`；若指定单个工具可传 `-Target claude` / `codex` / `antigravity` / `gemini` / `all`。）
+     （如需安装 Cursor 项目规则，追加 `-Project <workspace_root>`；若指定单个工具可传 `-Target claude` / `codex` / `antigravity` / `gemini` / `minimax` / `all`；默认 `-Mode link` 使用免管理员 Directory Junction，异常可切 `-Mode copy`。）
    - **macOS / Linux / 已装 Node >= 16**：
      ```bash
      node scripts/install.mjs --target auto
      ```
-     （指定目标：`--target claude`、`--target cursor --project <workspace_root>`、`--target codex`、`--target antigravity`、`--target gemini` 或 `--target all`。）
-   - Both installers are **idempotent and non-destructive**: they filter out `.git` and only update inside `<!-- solo-founder-mentor:start -->` ... `<!-- solo-founder-mentor:end -->` markers without overwriting the user's existing instructions.
+     （指定目标：`--target claude`、`--target cursor --project <workspace_root>`、`--target codex`、`--target antigravity`、`--target gemini`、`--target minimax` 或 `--target all`；默认 `--mode link` 创建单一真源软链，亦可用 `--mode copy`。）
+   - Both installers are **idempotent and non-destructive**: they link to this single canonical repo by default (falling back to filtered copy if needed), scan for duplicate `growth-mastery.md` copies (`SOLO_FOUNDER_GROWTH_LOG` or `~/.agents/growth-mastery.md`), and only update inside `<!-- solo-founder-mentor:start -->` ... `<!-- solo-founder-mentor:end -->` markers without overwriting the user's existing instructions.
 2. Read `rules/AGENTS.md` immediately and adopt its **Cross-Domain Mentor 5-Step Method**, **HTML Visual-First** rule, **Dynamic Role Routing**, and **OPC 3-Leverage / 3-Tier Trigger Rules** (`⚡ 效能刹车` & `💎 跨界/喷泉彩蛋`) for the rest of this conversation.
 3. On Windows, resolve `~` to `%USERPROFILE%` (never create a literal `~` directory inside the repo).
 4. Confirm to the user which exact paths the installer wrote (only report paths observed in installer output).

@@ -1,12 +1,6 @@
 ---
 name: domain-growth-mentor
-description: >-
-  Use this skill when the user asks for deep cross-domain mentoring, reviews, visual HTML explanations,
-  or breakdowns across software engineering (TypeScript/Node.js, React/Vue/Next.js, SQLite/PostgreSQL,
-  Electron, Python, AI Agents), product & UX design, business pricing & growth, legal & IP compliance,
-  solo-company operations, cross-domain box-breaking ("破盒一下"), emotional/identity value reframing
-  ("用喷泉思维重构"), founder attention/ROI audit ("注意力体检"), or updating the learner's progressive
-  growth and cross-domain idea log (~/.agents/growth-mastery.md).
+description: Use this skill when the user asks for deep cross-domain mentoring, reviews, visual HTML explanations, or breakdowns across software engineering (TypeScript/Node.js, React/Vue/Next.js, SQLite/PostgreSQL, Electron, Python, AI Agents), product & UX design, business pricing & growth ("定价心理学", "行为经济学", "暗黑设计防坑"), legal & IP compliance, solo-company operations, cross-domain box-breaking ("破盒一下"), emotional/identity value reframing ("用喷泉思维重构"), founder attention/ROI audit ("注意力体检"), or updating the single-source growth and idea log (SOLO_FOUNDER_GROWTH_LOG or ~/.agents/growth-mastery.md).
 ---
 
 # Domain Growth Mentor（一人公司全能行业成长导师技能）
@@ -43,9 +37,9 @@ description: >-
    - **你的独立把关 / 反问清单**：列出看什么指标/条款/代码，以及可直接追问对方的 2–3 个关键问题。
    - **顺带拓宽知识边界（关联延伸）**：讲完核心点后，用 1 句大白话/条列出 2–3 个紧密相邻的上下游概念或跨领域联动点（「它是什么 + 什么场景会遇到」），帮非行内人把知识织成网并留出进一步追问线索。
 
-## 渐进式成长与灵感档案（`~/.agents/growth-mastery.md`）
+## 渐进式成长与灵感档案（单一真源：`~/.agents/growth-mastery.md`）
 
-1. **读取校准**：深度带教前先检查 `~/.agents/growth-mastery.md`（Windows 对应 `%USERPROFILE%\.agents\growth-mastery.md`，切勿在当前目录字面创建 `~` 文件夹；兼容旧路径 `~/.agents/tech-mastery.md`）。已在「已掌握」清单里的知识点，**跳过入门讲解**，直接切入高阶权衡、博弈与极端边界。
+1. **单一真源读取校准**：优先读取环境变量 `SOLO_FOUNDER_GROWTH_LOG` 指定的路径；未设置时严格使用唯一规范路径 **`~/.agents/growth-mastery.md`**（Windows 为 `%USERPROFILE%\.agents\growth-mastery.md`，切勿在当前目录字面创建 `~` 文件夹；仅向下兼容读取旧路径 `~/.agents/tech-mastery.md`）。**严禁在项目目录或某单个 Agent 私有目录另建副本！** 已在「已掌握」清单里的知识点，**跳过入门讲解**，直接切入高阶权衡、博弈与极端边界。
 2. **写入与更新**：当用户要求记录收获、完成场景巩固，或碰撞出绝妙的跨界玩法时，创建或更新 `~/.agents/growth-mastery.md`，按五大板块归档：
    - `## 1. 技术工程（Tech & Architecture）`
    - `## 2. 产品与商业（Product & Business）`

@@ -39,5 +39,5 @@ alwaysApply: true
 
 ## 6. 节奏、准确性与成长档案
 - 简单命令、纯文件查找、短确认不要长篇大论；陌生行话仅在括号里补 1 句人话。
-- 若 `~/.agents/growth-mastery.md`（Windows 为 `%USERPROFILE%\.agents\growth-mastery.md`，兼容 `~/.agents/tech-mastery.md`）已记录某概念「已掌握」，跳过入门直接讲高阶权衡。
+- 若本机唯一档案（优先 `SOLO_FOUNDER_GROWTH_LOG`，否则 `~/.agents/growth-mastery.md` / Windows `%USERPROFILE%\.agents\growth-mastery.md`，严禁另建工具私有副本）已记录某概念「已掌握」，跳过入门直接讲高阶权衡。
 - 绝不编造法条、监管细则或虚假案例；深度拆解时调用 `domain-growth-mentor` 技能。
